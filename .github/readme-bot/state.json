@@ -6,7 +6,6 @@
     "https://github.com/cdnjs/cdnjs/pull/2652",
     "https://github.com/cdnjs/cdnjs/pull/2654",
     "https://github.com/commenthol/date-holidays/pull/677",
-    "https://github.com/hacs/default/pull/13700",
     "https://github.com/httpie/cli/pull/1259",
     "https://github.com/illuhin/midea_modified_HA/commit/0175318090f1679a3636ff31d617f9934fc5e5c8",
     "https://github.com/illuhin/midea_modified_HA/commit/289d3221be265c46981ceb751d4496179d4367d7",
@@ -39,7 +38,6 @@
     "https://github.com/wuwentao/midea_ac_lan/pull/1189",
     "https://github.com/xZetsubou/hass-localtuya/pull/881",
     "repo:marcoschicote/capistrano3-autoscaling-deploy",
-    "repo:marcoschicote/ha-tuya-vacuum-local-map",
-    "repo:marcoschicote/website-comments"
+    "repo:marcoschicote/ha-tuya-vacuum-local-map"
   ]
 }

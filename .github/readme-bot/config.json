@@ -10,7 +10,9 @@
     "marcoschicote/marcoschicote",
     "marcoschicote/ha-config",
     "marcoschicote/website",
-    "marcoschicote/wallpaper_picker"
+    "marcoschicote/wallpaper_picker",
+    "marcoschicote/website-comments",
+    "hacs/default"
   ],
   "ignore_items": []
 }
